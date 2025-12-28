@@ -3,6 +3,7 @@ import HtmlMinifier from 'vite-plugin-html-minifier';
 
 export default defineConfig({
   base: '/',
+  root: 'promo/talas-koji-dolazi',
 
   plugins: [
     HtmlMinifier({
